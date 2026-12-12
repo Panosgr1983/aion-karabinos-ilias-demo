@@ -193,6 +193,17 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
   body{padding-bottom:96px}
   h2{margin-bottom:32px}
 }
+/* clinic + people grids */
+.clinic-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}
+.clinic-grid figure{margin:0;border-radius:var(--r);overflow:hidden}
+.clinic-grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.clinic-grid figure:hover img{transform:scale(1.05)}
+.clinic-grid .cl0{grid-column:span 2;grid-row:span 2}
+.people-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.people-grid figure{margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5}
+.people-grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.people-grid figure:hover img{transform:scale(1.04)}
+@media(max-width:900px){.clinic-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}.clinic-grid .cl0{grid-column:span 2;grid-row:span 1}.people-grid{grid-template-columns:1fr}}
 /* gallery */
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));grid-auto-rows:180px;gap:12px}
 .gal figure{margin:0;border-radius:var(--r);overflow:hidden;position:relative}
@@ -222,7 +233,7 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
   </div>
 </div></header>
 
-<section class="hero"><div class="hero-bg"><img src="img/hero-ai.png" alt="" class="on" data-img="0"><img src="img/hero-2-ai.png" alt="" class="" data-img="1"><img src="img/hero-3-ai.png" alt="" class="" data-img="2"></div><div class="hero-inner"><div class="slides">
+<section class="hero"><div class="hero-bg"><img src="img/people-2.png" alt="" class="on" data-img="0"><img src="img/hero-ai.png" alt="" class="" data-img="1"><img src="img/hero-2-ai.png" alt="" class="" data-img="2"></div><div class="hero-inner"><div class="slides">
       <div class="slide on" data-i="0">
         <div class="k">Καρδιολόγος</div>
         <h1>Φροντίδα με<br>σαφή βήματα.</h1>
@@ -271,6 +282,14 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
 
 <section><div class="w bio"><div><div class="k">Ο ιατρός</div><h2 style="margin-bottom:20px">Βιογραφικό</h2><p style="color:color-mix(in srgb,var(--ink) 78%,transparent)">ΚΑΡΑΜΠΙΝΟΣ ΗΛΙΑΣ — Καρδιολόγος, Βέικου 67. Η επικοινωνία γίνεται τηλεφωνικά ή από τη φόρμα, με σαφή ενημέρωση για τα επόμενα βήματα.</p><div class="tl-c"><div class="c"><b>2008</b><small>Έναρξη ιδιωτικού ιατρείου</small></div><div class="c"><b>2010</b><small>Ανάληψη διεύθυνσης κλινικής</small></div><div class="c"><b>Σήμερα</b><small>Συνεχής κλινική πράξη</small></div></div></div><div class="bio-img"><img src="img/space-ai.png" alt=""></div></div></section>
 
+<section><div class="w">
+  <div class="k">Ο γιατρός</div>
+  <h2>Πρόσωπο με πρόσωπο</h2>
+  <div class="people-grid">
+    <figure><img src="img/people-1.png" alt="" loading="lazy"></figure><figure><img src="img/people-2.png" alt="" loading="lazy"></figure><figure><img src="img/people-3.png" alt="" loading="lazy"></figure>
+  </div>
+</div></section>
+
 <section class="alt"><div class="w">
   <div class="k">Η προσέγγιση</div>
   <h2>Πώς λειτουργεί η επίσκεψη</h2>
@@ -293,6 +312,15 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
   <h2>Συχνές ερωτήσεις</h2>
   <div class="faq-c"><div class="c"><h3>Χρειάζομαι παραπεμπτικό για την επίσκεψη;</h3><p>Για ιδιωτική επίσκεψη δεν απαιτείται παραπεμπτικό. Αν θέλετε να χρησιμοποιήσετε ασφαλιστικό φορέα, ρωτήστε τηλεφωνικά πριν το ραντεβού ώστε να ξέρετε τι χρειάζεται.</p></div><div class="c"><h3>Τι να έχω μαζί μου;</h3><p>Πρόσφατες εξετάσεις αίματος, ηλεκτροκαρδιογράφημα, τυχόν υπερηχογράφημα ή στεφανιογραφία, και τη λίστα με τα φάρμακα που παίρνετε.</p></div><div class="c"><h3>Πόσο διαρκεί η πρώτη επίσκεψη;</h3><p>Η πρώτη επίσκεψη διαρκεί συνήθως 20 έως 30 λεπτά, γιατί περιλαμβάνει λήψη ιστορικού, εξέταση και συζήτηση του πλάνου.</p></div><div class="c"><h3>Πόσο συχνά πρέπει να επανέρχομαι;</h3><p>Εξαρτάται από τη διάγνωση. Ο ιατρός ορίζει το διάστημα επανελέγχου σε κάθε επίσκεψη και το γράφει στις οδηγίες που παίρνετε.</p></div><div class="c"><h3>Είναι απαραίτητη η νηστεία;</h3><p>Μόνο αν γίνει λιπιδαιμικός έλεγχος στο ιατρείο. Σε αυτή την περίπτωση ενημερώνεστε τηλεφωνικά κατά τον προγραμματισμό.</p></div><div class="c"><h3>Μπορώ να στείλω εξετάσεις πριν την επίσκεψη;</h3><p>Ναι, αν έχετε ψηφιακά αρχεία. Ενημερώστε τηλεφωνικά για τον τρόπο αποστολής ώστε ο ιατρός να τα δει πριν το ραντεβού.</p></div></div>
 
+</div></section>
+
+<section class="alt"><div class="w">
+  <div class="k">Ο χώρος μας</div>
+  <h2>Το ιατρείο μας</h2>
+  <p style="max-width:62ch;color:color-mix(in srgb,var(--ink) 74%,transparent);margin-bottom:36px">Περάστε από μια βόλτα στον χώρο όπου γίνονται οι επισκέψεις.</p>
+  <div class="clinic-grid">
+    <figure class="cl0"><img src="img/space-ai.png" alt="" loading="lazy"></figure><figure class="cl1"><img src="img/gallery-1-ai.png" alt="" loading="lazy"></figure><figure class="cl2"><img src="img/service-ai-3.png" alt="" loading="lazy"></figure><figure class="cl3"><img src="img/gallery-2-ai.png" alt="" loading="lazy"></figure>
+  </div>
 </div></section>
 
 <section><div class="w">
