@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:hsl(355 26% 10%);--paper:hsl(34 40% 97%);--accent:hsl(355 44% 33%);--accent2:hsl(35 52% 48%);--soft:hsl(355 24% 94%);--line:color-mix(in srgb,var(--ink) 12%,transparent);--r:999px}
+:root{--ink:hsl(332.66666666666674 22% 13%);--paper:hsl(34 40% 97%);--accent:hsl(351 40% 42%);--accent2:hsl(311 50% 48%);--soft:hsl(331.75 24% 96%);--line:color-mix(in srgb,var(--ink) 12%,transparent);--r:999px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:"Inter",system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
 .w{max-width:1152px;margin:0 auto;padding:0 24px}
@@ -52,6 +52,23 @@ section{--reveal-y:14px}
 .contact button{padding:16px;background:var(--ink);color:var(--paper);border:0;border-radius:var(--r);font-weight:700;cursor:pointer;width:100%}
 .contact button:hover{background:var(--accent)}
 @media(max-width:900px){.cg{grid-template-columns:1fr}}
+.trust-cards{max-width:1152px;margin:0 auto;padding:40px 24px}
+.trust-cards .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.trust-cards .item{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px;text-align:center}
+.trust-cards .i{font-size:1.6rem;display:block;margin-bottom:10px}
+.trust-cards .l{font-size:.9rem;line-height:1.4}
+.bio{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.bio-img{aspect-ratio:1;border-radius:var(--r);overflow:hidden}
+.bio-img img{width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.bio{grid-template-columns:1fr}}
+.tl-c{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:32px}
+.tl-c .c{background:color-mix(in srgb,var(--accent) 7%,var(--paper));border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.tl-c b{display:block;font-family:var(--font-d),serif;font-size:1.3rem;color:var(--accent);margin-bottom:6px}
+.tl-c small{font-size:.85rem;line-height:1.5;color:color-mix(in srgb,var(--ink) 70%,transparent)}
+.faq-c{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.faq-c .c{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.faq-c h3{font-size:1rem;margin-bottom:10px;color:var(--accent)}
+.faq-c p{font-size:.9rem;color:color-mix(in srgb,var(--ink) 74%,transparent)}
 h1,h2,h3{font-family:"Fraunces",serif;font-weight:400;line-height:1.15;margin:0}
 h1{font-size:clamp(2.4rem,5vw,4.2rem)}
 h2{font-size:clamp(1.7rem,2.8vw,2.4rem);margin-bottom:48px}
@@ -164,6 +181,16 @@ footer{padding:32px 0;font-size:.82rem;color:color-mix(in srgb,var(--ink) 55%,tr
   body{padding-bottom:76px}
   h2{margin-bottom:32px}
 }
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:12px}
+.gal figure{margin:0;border-radius:var(--r);overflow:hidden;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gal figure:hover img{transform:scale(1.06)}
+.gal .g0{grid-column:span 2;grid-row:span 2}
+.gal .g3{grid-column:span 2}
+.det-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:0;height:180px}
+.det-strip img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}.gal .g0{grid-column:span 2;grid-row:span 1}.gal .g3{grid-column:span 2}.det-strip{height:110px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -176,7 +203,7 @@ footer{padding:32px 0;font-size:.82rem;color:color-mix(in srgb,var(--ink) 55%,tr
   </div>
 </div></header>
 
-<section class="hero"><div class="hero-bg"><img src="img/hero.jpg" alt="" class="on" data-img="0"><img src="img/service-1.jpg" alt="" class="" data-img="1"><img src="img/service-2.jpg" alt="" class="" data-img="2"></div><div class="hero-inner"><div class="slides">
+<section class="hero"><div class="hero-bg"><img src="img/hero-ai.png" alt="" class="on" data-img="0"><img src="img/hero-2-ai.png" alt="" class="" data-img="1"><img src="img/hero-3-ai.png" alt="" class="" data-img="2"></div><div class="hero-inner"><div class="slides">
       <div class="slide on" data-i="0">
         <div class="k">Καρδιολόγος</div>
         <h1>Φροντίδα με<br>σαφή βήματα.</h1>
@@ -205,9 +232,7 @@ footer{padding:32px 0;font-size:.82rem;color:color-mix(in srgb,var(--ink) 55%,tr
         </div>
       </div><div class="dots"><button class="on" data-dot="0" aria-label="Διαφάνεια 1"></button><button class="" data-dot="1" aria-label="Διαφάνεια 2"></button><button class="" data-dot="2" aria-label="Διαφάνεια 3"></button></div></div></div></section>
 
-<div class="trust"><div class="w">
-<div><span>🏥</span><span>Διευθυντής Β' Καρδιολογικής Κλινικής, Ευρωκλινική Αθηνών (2010–σήμερα)</span></div><div><span>⏱</span><span>Ιδιωτικό ιατρείο από το 2008</span></div><div><span>📍</span><span>Γαλάτσι</span></div><div><span>✓</span><span>Μέλος Ελληνικής Καρδιολογικής Εταιρείας</span></div>
-</div></div>
+<div class="trust-cards"><div class="grid"><div class="item"><span class="i">🏥</span><span class="l">Διευθυντής Β' Καρδιολογικής Κλινικής, Ευρωκλινική Αθηνών (2010–σήμερα)</span></div><div class="item"><span class="i">⏱</span><span class="l">Ιδιωτικό ιατρείο από το 2008</span></div><div class="item"><span class="i">📍</span><span class="l">Γαλάτσι</span></div><div class="item"><span class="i">✓</span><span class="l">Μέλος Ελληνικής Καρδιολογικής Εταιρείας</span></div></div></div>
 
 <section><div class="w">
   <div class="k">Εξειδίκευση</div>
@@ -225,17 +250,7 @@ footer{padding:32px 0;font-size:.82rem;color:color-mix(in srgb,var(--ink) 55%,tr
   </div>
 </div></section>
 
-<section><div class="w bio">
-  <div class="bio-img"><img src="img/service-3.jpg" alt=""></div>
-  <div>
-    <div class="k">Ο ιατρός</div>
-    <h2 style="margin-bottom:20px">Βιογραφικό</h2>
-    <p style="color:color-mix(in srgb,var(--ink) 78%,transparent)">ΚΑΡΑΜΠΙΝΟΣ ΗΛΙΑΣ — Καρδιολόγος, Βέικου 67. Η επικοινωνία γίνεται τηλεφωνικά ή από τη φόρμα, με σαφή ενημέρωση για τα επόμενα βήματα.</p>
-    <div class="tl">
-      <div><b>2008</b><small>Έναρξη ιδιωτικού ιατρείου</small></div><div><b>2010</b><small>Ανάληψη διεύθυνσης κλινικής</small></div><div><b>Σήμερα</b><small>Συνεχής κλινική πράξη</small></div>
-    </div>
-  </div>
-</div></section>
+<section><div class="w bio"><div><div class="k">Ο ιατρός</div><h2 style="margin-bottom:20px">Βιογραφικό</h2><p style="color:color-mix(in srgb,var(--ink) 78%,transparent)">ΚΑΡΑΜΠΙΝΟΣ ΗΛΙΑΣ — Καρδιολόγος, Βέικου 67. Η επικοινωνία γίνεται τηλεφωνικά ή από τη φόρμα, με σαφή ενημέρωση για τα επόμενα βήματα.</p><div class="tl-c"><div class="c"><b>2008</b><small>Έναρξη ιδιωτικού ιατρείου</small></div><div class="c"><b>2010</b><small>Ανάληψη διεύθυνσης κλινικής</small></div><div class="c"><b>Σήμερα</b><small>Συνεχής κλινική πράξη</small></div></div></div><div class="bio-img"><img src="img/space-ai.png" alt=""></div></div></section>
 
 <section class="alt"><div class="w">
   <div class="k">Η προσέγγιση</div>
@@ -257,10 +272,19 @@ footer{padding:32px 0;font-size:.82rem;color:color-mix(in srgb,var(--ink) 55%,tr
 <section class="alt"><div class="w">
   <div class="k">Χρήσιμες πληροφορίες</div>
   <h2>Συχνές ερωτήσεις</h2>
-  <div class="faq">
-<details><summary>Χρειάζομαι παραπεμπτικό για την επίσκεψη;</summary><p>Για ιδιωτική επίσκεψη δεν απαιτείται παραπεμπτικό. Αν θέλετε να χρησιμοποιήσετε ασφαλιστικό φορέα, ρωτήστε τηλεφωνικά πριν το ραντεβού ώστε να ξέρετε τι χρειάζεται.</p></details><details><summary>Τι να έχω μαζί μου;</summary><p>Πρόσφατες εξετάσεις αίματος, ηλεκτροκαρδιογράφημα, τυχόν υπερηχογράφημα ή στεφανιογραφία, και τη λίστα με τα φάρμακα που παίρνετε.</p></details><details><summary>Πόσο διαρκεί η πρώτη επίσκεψη;</summary><p>Η πρώτη επίσκεψη διαρκεί συνήθως 20 έως 30 λεπτά, γιατί περιλαμβάνει λήψη ιστορικού, εξέταση και συζήτηση του πλάνου.</p></details><details><summary>Πόσο συχνά πρέπει να επανέρχομαι;</summary><p>Εξαρτάται από τη διάγνωση. Ο ιατρός ορίζει το διάστημα επανελέγχου σε κάθε επίσκεψη και το γράφει στις οδηγίες που παίρνετε.</p></details><details><summary>Είναι απαραίτητη η νηστεία;</summary><p>Μόνο αν γίνει λιπιδαιμικός έλεγχος στο ιατρείο. Σε αυτή την περίπτωση ενημερώνεστε τηλεφωνικά κατά τον προγραμματισμό.</p></details><details><summary>Μπορώ να στείλω εξετάσεις πριν την επίσκεψη;</summary><p>Ναι, αν έχετε ψηφιακά αρχεία. Ενημερώστε τηλεφωνικά για τον τρόπο αποστολής ώστε ο ιατρός να τα δει πριν το ραντεβού.</p></details>
+  <div class="faq-c"><div class="c"><h3>Χρειάζομαι παραπεμπτικό για την επίσκεψη;</h3><p>Για ιδιωτική επίσκεψη δεν απαιτείται παραπεμπτικό. Αν θέλετε να χρησιμοποιήσετε ασφαλιστικό φορέα, ρωτήστε τηλεφωνικά πριν το ραντεβού ώστε να ξέρετε τι χρειάζεται.</p></div><div class="c"><h3>Τι να έχω μαζί μου;</h3><p>Πρόσφατες εξετάσεις αίματος, ηλεκτροκαρδιογράφημα, τυχόν υπερηχογράφημα ή στεφανιογραφία, και τη λίστα με τα φάρμακα που παίρνετε.</p></div><div class="c"><h3>Πόσο διαρκεί η πρώτη επίσκεψη;</h3><p>Η πρώτη επίσκεψη διαρκεί συνήθως 20 έως 30 λεπτά, γιατί περιλαμβάνει λήψη ιστορικού, εξέταση και συζήτηση του πλάνου.</p></div><div class="c"><h3>Πόσο συχνά πρέπει να επανέρχομαι;</h3><p>Εξαρτάται από τη διάγνωση. Ο ιατρός ορίζει το διάστημα επανελέγχου σε κάθε επίσκεψη και το γράφει στις οδηγίες που παίρνετε.</p></div><div class="c"><h3>Είναι απαραίτητη η νηστεία;</h3><p>Μόνο αν γίνει λιπιδαιμικός έλεγχος στο ιατρείο. Σε αυτή την περίπτωση ενημερώνεστε τηλεφωνικά κατά τον προγραμματισμό.</p></div><div class="c"><h3>Μπορώ να στείλω εξετάσεις πριν την επίσκεψη;</h3><p>Ναι, αν έχετε ψηφιακά αρχεία. Ενημερώστε τηλεφωνικά για τον τρόπο αποστολής ώστε ο ιατρός να τα δει πριν το ραντεβού.</p></div></div>
+
+</div></section>
+
+<section><div class="w">
+  <div class="k">Ο χώρος</div>
+  <h2>Περάστε μια βόλτα</h2>
+  <div class="gal">
+    <figure class="g0"><img src="img/gallery-1-ai.png" alt="" loading="lazy"></figure><figure class="g1"><img src="img/service-ai-3.png" alt="" loading="lazy"></figure><figure class="g2"><img src="img/gallery-2-ai.png" alt="" loading="lazy"></figure><figure class="g3"><img src="img/service-ai-4.png" alt="" loading="lazy"></figure><figure class="g4"><img src="img/gallery-3-ai.png" alt="" loading="lazy"></figure><figure class="g5"><img src="img/detail-1-ai.png" alt="" loading="lazy"></figure>
   </div>
 </div></section>
+
+<div class="det-strip"><img src="img/detail-1-ai.png" alt="" loading="lazy"><img src="img/hero-2-ai.png" alt="" loading="lazy"><img src="img/detail-2-ai.png" alt="" loading="lazy"><img src="img/hero-3-ai.png" alt="" loading="lazy"><img src="img/detail-3-ai.png" alt="" loading="lazy"><img src="img/hero-ai.png" alt="" loading="lazy"></div>
 
 <section class="contact" id="ep"><div class="w">
   
@@ -271,7 +295,7 @@ footer{padding:32px 0;font-size:.82rem;color:color-mix(in srgb,var(--ink) 55%,tr
       <p style="font-size:1.4rem;margin:0 0 18px"><a href="tel:2102922771" style="text-decoration:none">210 292 2771</a></p>
       <p style="margin-bottom:16px">Βέικου 42, Γαλάτσι</p>
       
-      <img src="img/space.jpg" alt="" style="width:100%;border-radius:var(--r);margin-top:20px">
+      <img src="img/space-ai.png" alt="" style="width:100%;border-radius:var(--r);margin-top:20px">
     </div>
     <form id="f">
       <input name="name" placeholder="Ονοματεπώνυμο" required>
