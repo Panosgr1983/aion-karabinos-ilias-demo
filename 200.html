@@ -171,7 +171,7 @@ details p{margin-top:14px;font-size:.95rem;color:color-mix(in srgb,var(--ink) 75
 input,textarea{width:100%;padding:14px;border-radius:var(--r);border:1px solid color-mix(in srgb,var(--paper) 25%,transparent);background:transparent;color:var(--paper);font:inherit;margin-bottom:12px}
 input::placeholder,textarea::placeholder{color:color-mix(in srgb,var(--paper) 45%,transparent)}
 button{padding:15px;background:var(--accent);color:#fff;border:0;border-radius:999px;font-weight:700;cursor:pointer;width:100%}
-footer{padding:40px 0 48px;font-size:.85rem;color:color-mix(in srgb,var(--ink) 72%,transparent);border-top:1px solid var(--line);line-height:1.6}
+footer{position:relative;z-index:2;margin-top:0;clear:both;padding:40px 24px 48px;font-size:.85rem;color:color-mix(in srgb,var(--ink) 76%,transparent);background:var(--paper);border-top:1px solid var(--line);line-height:1.7;text-align:center}
 footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
 /* sticky mobile bar */
 .mbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--ink);padding:10px;gap:8px}
@@ -190,7 +190,7 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
   .tl div::before{top:6px;left:-6px}
   .mbar{display:flex}
   .burger-wrap{display:block}
-  body{padding-bottom:76px}
+  body{padding-bottom:96px}
   h2{margin-bottom:32px}
 }
 /* gallery */
@@ -200,9 +200,10 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
 .gal figure:hover img{transform:scale(1.06)}
 .gal .g0{grid-column:span 2;grid-row:span 2}
 .gal .g3{grid-column:span 2}
-.det-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:0;height:180px}
-.det-strip img{width:100%;height:100%;object-fit:cover;display:block}
-@media(max-width:900px){.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:140px}.gal .g0{grid-column:span 2;grid-row:span 2}.gal .g3{grid-column:span 2}.det-strip{height:110px}}
+.det-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin:0 0 0}
+.det-strip img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+@media(min-width:901px){.det-strip{grid-template-columns:repeat(6,1fr)}}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:140px}.gal .g0{grid-column:span 2;grid-row:span 2}.gal .g3{grid-column:span 2}.det-strip{grid-template-columns:repeat(3,1fr)}}
 /* contact heading contrast */
 .contact .k{color:var(--accent2,var(--accent));opacity:1}
 .contact h2{color:var(--paper);opacity:1}
@@ -302,7 +303,7 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
   </div>
 </div></section>
 
-<div class="det-strip"><img src="img/detail-1-ai.png" alt="" loading="lazy"><img src="img/hero-2-ai.png" alt="" loading="lazy"><img src="img/detail-2-ai.png" alt="" loading="lazy"><img src="img/hero-3-ai.png" alt="" loading="lazy"><img src="img/detail-3-ai.png" alt="" loading="lazy"><img src="img/hero-ai.png" alt="" loading="lazy"></div>
+<section style="padding:0"><div class="det-strip"><img src="img/detail-1-ai.png" alt="" loading="lazy"><img src="img/hero-2-ai.png" alt="" loading="lazy"><img src="img/detail-2-ai.png" alt="" loading="lazy"><img src="img/hero-3-ai.png" alt="" loading="lazy"><img src="img/detail-3-ai.png" alt="" loading="lazy"><img src="img/hero-ai.png" alt="" loading="lazy"></div></section>
 
 <section class="contact" id="ep"><div class="w">
   
