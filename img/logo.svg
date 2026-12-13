@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 88" width="520" height="88" role="img" aria-label="Ηλίας Καραμπίνος">
+  <g transform="translate(0,4) scale(.98)">
+    <path d="M8 62 A34 34 0 0 1 72 62" fill="none" stroke="hsl(351 40% 42%)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M16 62 A26 26 0 0 1 64 62" fill="none" stroke="hsl(332.66666666666674 22% 13%)" stroke-width="1" opacity=".35"/>
+    <text x="40" y="54" text-anchor="middle" font-family="Fraunces, serif" font-size="30" fill="hsl(332.66666666666674 22% 13%)" letter-spacing="1">ΚΑΗ</text></g>
+  <text x="100" y="40" font-family="Fraunces, serif" font-size="25" letter-spacing="1.4" fill="hsl(332.66666666666674 22% 13%)" font-weight="600">Ηλίας Καραμπίνος</text>
+  <line x1="100" y1="52" x2="177" y2="52" stroke="hsl(351 40% 42%)" stroke-width="1.5" opacity=".8"/>
+  <text x="100" y="70" font-family="Inter, sans-serif" font-size="12.5" letter-spacing="2.6" fill="rgba(0,0,0,.55)">ΚΑΡΔΙΟΛΌΓΟΣ</text>
+</svg>
