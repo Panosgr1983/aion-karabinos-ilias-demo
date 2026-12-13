@@ -1,0 +1,114 @@
+[
+ {
+  "slot": "hero-1",
+  "source": "pool",
+  "rel": "health/health-p05.jpg",
+  "credit": "Unsplash pool",
+  "alt": ""
+ },
+ {
+  "slot": "people-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-XSPFs82j_v0.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Elderly doctor wearing glasses and stethoscope in office"
+ },
+ {
+  "slot": "people-2",
+  "source": "pool",
+  "rel": "health/health-p03.jpg",
+  "credit": "Unsplash pool",
+  "alt": "doctor using tablet"
+ },
+ {
+  "slot": "svc-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-fx9RJgZYRUE.jpg",
+  "credit": "Photo by CDC on Unsplash",
+  "alt": "a young child is being examined by a doctor"
+ },
+ {
+  "slot": "hero-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-MJmsLpeHPfg.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor consulting with a patient in an office"
+ },
+ {
+  "slot": "hero-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-r89UoZoDYVo.jpg",
+  "credit": "Photo by Deliberate Directions on Unsplash",
+  "alt": "A bright and modern office interior is shown"
+ },
+ {
+  "slot": "bio",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-srTPWPbK0Dg.jpg",
+  "credit": "Photo by Musemind on Unsplash",
+  "alt": "a room with a desk and a chair"
+ },
+ {
+  "slot": "svc-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-LbUOh89q4Es.jpg",
+  "credit": "Photo by CDC on Unsplash",
+  "alt": "a woman with a stethoscope listening to a patient"
+ },
+ {
+  "slot": "svc-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-jY4a5z0laXY.jpg",
+  "credit": "Photo by Felipe Queiroz Alves on Unsplash",
+  "alt": "a person in a white shirt holding a stethoscope"
+ },
+ {
+  "slot": "people-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-xM_1ZYHOc9E.jpg",
+  "credit": "Photo by Cdn Pages on Unsplash",
+  "alt": "woman in white long sleeve shirt holding white printer paper"
+ },
+ {
+  "slot": "gallery-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u--1_q0o5I5D8.jpg",
+  "credit": "Photo by Wafiq Raza on Unsplash",
+  "alt": "A reception desk with artwork on the wall"
+ },
+ {
+  "slot": "gallery-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-3hTQWOv0yjQ.jpg",
+  "credit": "Photo by Mufid Majnun on Unsplash",
+  "alt": "person wearing black and white long sleeve shirt"
+ },
+ {
+  "slot": "gallery-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-tl447mekwuQ.jpg",
+  "credit": "Photo by National Cancer Institute on Unsplash",
+  "alt": "A smiling doctor in a white coat talking to a patient in a clinic"
+ },
+ {
+  "slot": "detail-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-kHAqo7qXoJw.jpg",
+  "credit": "Photo by Stephen Andrews on Unsplash",
+  "alt": "text"
+ },
+ {
+  "slot": "detail-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-YhJkERWHFnU.jpg",
+  "credit": "Photo by yann maignan on Unsplash",
+  "alt": "brown and white painted living room"
+ },
+ {
+  "slot": "contact",
+  "source": "pool",
+  "rel": "health/health-p02.jpg",
+  "credit": "Unsplash pool",
+  "alt": "office space"
+ }
+]
